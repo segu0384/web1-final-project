@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Aimee Seguin Mockup</title>
 </head>
 <body>
     <!-- div class with header and banner and small icon -->
@@ -45,9 +45,9 @@
     <!-- main part of the page with sections for different parts of the website so they can be modified with flexbox or grid -->
     <main>
         <article>
-            <h2>Our Services</h2>
             <!-- section with divs for "our services" part up to "our vision" -->
             <section class="services">
+                <h2>Our Services</h2>
                 <div class="service service-1">
                     <img id="digital" src="images/digital.jpg" alt="image for digital transformation" title="Digital Transformation">
                     <h3>Digital Transformation</h3>
@@ -87,8 +87,75 @@
                 <button type="submit">Learn More ▶</button>
             </section>
             <!-- section for "our team" with two divs that will be edited with grid -->
-            <section class="our-team"></section>
+            <section class="our-team">
+                <h2>Our Team</h2>
+                <div class="team team-1">
+                    <img id="john-doe" src="images/john.jpg" alt="Image of John Doe" title="John Doe">
+                    <h3>John Doe</h3>
+                    <h4>CEO and Co-owner</h4>
+                    <hr>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloremque laudantium sequi architecto distinctio, modi officia explicabo, cupiditate tempore adipisci minima, quas officiis magnam maiores alias fugiat esse neque incidunt.</p>
+                </div>
+                <div class="team team-2">
+                    <img id="bob-rite" src="images/bob.jpg" alt="Image of Bob Rite" title="Bob Rite">
+                    <h3>Bob Rite</h3>
+                    <h4>CFO and Co-owner</h4>
+                    <hr>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, dicta facere alias, minima voluptas adipisci illum ad voluptatem eum quis repellendus ab consequatur iusto culpa sunt quasi? Eos, sint excepturi.</p>
+                </div>
+            </section>
+            <!-- section for the contact us section  -->
+            <section class="contact-us">
+                <h2>Contact Us</h2>
+                    <!-- 3 divs to be modified with flexbox or grid -->
+                    <div class="contact contact-1">
+                        <!-- a form is put here with no action as a placeholder -->
+                        <form>
+                            <h3>Send us a message</h3>
+                            <label for="full-name">Full Name</label>
+                            <input id="full-name" type="text" name="full name">
+                            <label for="your-email">Email</label>
+                            <input id="your-email" type="text" name="your email">
+                            <label for="your-message">Message</label>
+                            <textarea id="your-message" name="your message"></textarea>
+                            <button type="submit">Send</button>
+                        </form>
+                    </div>
+                    <div class="contact contact-2 hours">
+                        <h3>Hours of operation</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Days</th>
+                                    <th>Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday - Friday</td>
+                                    <td>9 AM - 6 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Saturday - Sunday</td>
+                                    <td>Closed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="contact contact-3 location">
+                        <h3>Location</h3>
+                        <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2803.990337251319!2d-75.76016752411228!3d45.34900732107257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e0!3m2!1sen!2sca!4v1796351978851!5m2!1sen!2sca" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+            </section>
         </article>
+        <!-- div with a footer tag to modify the background colours with CSS -->
+        <section class="footer">
+            <footer>
+                © Copyright Three Star Media, 2020
+                <br>
+                All images are taken from <a href="">Unsplash</a>
+            </footer>
+        </section>
     </main>
 </body>
 </html>
