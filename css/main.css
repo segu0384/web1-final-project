@@ -48,3 +48,94 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+
+
+
+/* MAIN STYLES */
+
+* {
+	box-sizing: border-box;
+}
+
+@font-face {
+	font-family: 'Open Sans';
+	src: url(OpenSans-VariableFont_wdth,wght.ttf);
+}
+
+html {
+	font-family:'Open Sans';
+	font-size: 16px;
+}
+
+main {
+	max-width: 1200px;
+}
+
+body {
+	background-color: white;
+}
+
+
+
+/* MOBILE STYLES */
+
+
+
+.navigation {
+	max-width: 1200px;
+	position:relative;
+	background-color:#222;
+}
+
+nav ul li{
+	/* display flex and justify all of the nav elements in the center */
+    display:flex;
+	justify-content: center;
+}
+
+nav ul li a{
+	/* remove the default underline */
+	text-decoration: none;
+	color: #c78c06;
+	/* add space in between all of the elements  */
+	padding: 4vw;
+}
+
+#logo {
+	/* use absolute position to make the logo sit on top of the background */
+	position: absolute;
+
+	/* add space in between the top, and left of the screen to match with the padding of the black background */
+	padding: 6vw 0 0 2vw;
+}
+
+nav li:first-child a {
+	display:flex;
+	justify-content: center;
+	color:#222;
+	background-color: #c78c06;
+	flex-basis: 100%;
+	padding-top: 30vw;
+	margin: 2vw 2vw 0 2vw;
+}
+
+.search-bar {
+	display: flex;
+	flex-basis: 100%;
+	padding: 0 2vw 2vw 2vw;
+}
+
+.search-bar input {
+	flex-grow: 1;
+	border: 1px solid #c78c06; 
+	padding: 1.3vw;
+}
+
+.search-bar button {
+	font-size: 24px;
+	color: #c78c06;
+	background-color:#222;
+	width: 35px;
+	border: 1px solid #c78c06;
+	cursor: pointer;
+}
