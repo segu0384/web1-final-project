@@ -29,6 +29,7 @@
     <!-- main part of the page with sections for different parts of the website so they can be modified with flexbox or grid -->
     <main>
         <article>
+            <!-- Sections with their own distinct classes for all the parts which will later be modified with CSS -->
             <section class="banner">
                 <img id="main-banner" src="images/main-banner.jpg" alt="Main banner of the website" title="Main Banner">
                 <!-- a container for the transparent black background behind the text on the banner -->
@@ -44,8 +45,8 @@
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus hic magnam temporibus maxime dolorum ipsa natus nobis quam illo, nemo sint at. Asperiores eum ad laboriosam quam architecto, cupiditate molestiae!</p>
                 <p>Repudiandae eligendi incidunt nostrum saepe temporibus dolorum impedit, iusto provident pariatur! Ut porro accusantium atque, amet voluptas, quidem hic magni aliquid consequuntur id eos fugiat laudantium recusandae, officiis expedita voluptatibus!</p>
             </section>
-            <!-- section with divs for "our services" part up to "our vision" -->
-            <section>
+            <!-- section with divs for "our services" part up to "our vision" divs have no classes to be modified with nth-child or nth-of-type  -->
+            <section class="services">
                 <h2>Our Services</h2>
                 <div>
                     <img id="digital" src="images/digital.jpg" alt="image for digital transformation" title="Digital Transformation">
@@ -79,23 +80,23 @@
                 </div>
             </section>
             <!-- mark the end of the "our services" section with the vision section -->
-            <section>
+            <section class="vision">
                 <img id="vision" src="images/vision.jpg" alt="image of Our Vision" title="Our Vision">
                 <h3>Our Vision</h3>
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate fugit explicabo, ab, consequuntur voluptates eligendi dicta est iure fugiat consequatur iste quae exercitationem, error perferendis ad aspernatur. Quas, accusamus sint.</p>
                 <button type="submit">Learn More ▶</button>
             </section>
             <!-- section for "our team" with two divs that will be edited with grid -->
-            <section class="field field-3 our-team">
+            <section class="team">
                 <h2>Our Team</h2>
-                <div class="team team-1">
+                <div>
                     <img id="john-doe" src="images/john.jpg" alt="Image of John Doe" title="John Doe">
                     <h3>John Doe</h3>
                     <h4>CEO and Co-owner</h4>
                     <hr>
                     <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta doloremque laudantium sequi architecto distinctio, modi officia explicabo, cupiditate tempore adipisci minima, quas officiis magnam maiores alias fugiat esse neque incidunt.</p>
                 </div>
-                <div class="team team-2">
+                <div>
                     <img id="bob-rite" src="images/bob.jpg" alt="Image of Bob Rite" title="Bob Rite">
                     <h3>Bob Rite</h3>
                     <h4>CFO and Co-owner</h4>
@@ -104,10 +105,10 @@
                 </div>
             </section>
             <!-- section for the contact us section  -->
-            <section class="field field-4 contact-us">
+            <section class="contact">
                 <h2>Contact Us</h2>
                     <!-- 3 divs to be modified with flexbox or grid -->
-                    <div class="contact contact-1">
+                    <div>
                         <!-- a form is put here with no action as a placeholder -->
                         <form>
                             <h3>Send us a message</h3>
@@ -120,7 +121,7 @@
                             <button type="submit">Send</button>
                         </form>
                     </div>
-                    <div class="contact contact-2 hours">
+                    <div>
                         <h3>Hours of operation</h3>
                         <table>
                             <thead>
@@ -141,7 +142,7 @@
                             </tbody>
                         </table>
                     </div>
-                    <div class="contact contact-3 location">
+                    <div>
                         <h3>Location</h3>
                         <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2803.990337251319!2d-75.76016752411228!3d45.34900732107257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e0!3m2!1sen!2sca!4v1796351978851!5m2!1sen!2sca" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
