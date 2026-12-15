@@ -367,10 +367,16 @@ nav li:first-child a {
 }
 
 .team p {
+	/* technically margin-left: 1.3vw; would also work here. */
 	padding-left: 1.3vw;
 }
 
 /* CONTACT US SECTION */
+
+.contact {
+	/* allows for the hours of operation section underneath to correctly space itself */
+	padding-inline: 1.3vw;
+}
 
 .contact h2 {
 	margin-top: 10vw;
@@ -385,7 +391,6 @@ nav li:first-child a {
 	flex-direction: column;
 	/* thanks to MDN, adds space in between everything as opposed to setting padding or line height. Gap also affects the distance in between elements and the button */
 	gap: 0.5rem;
-	padding: 1.3vw;
 }
 
 input {
@@ -405,4 +410,55 @@ textarea {
 	background-color: black;
 	color: #c78c06;
 	cursor: pointer;
+}
+
+
+/* HOURS OF OPERATION STYLING */
+
+.contact div:nth-of-type(2) h3 {
+	margin-bottom: 3vw;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+th, td {
+	border: 1px solid black;
+	text-align: left;
+	padding: 4vw;
+}
+
+th {
+	background-color: #ffe6ac;
+	text-align: center;
+}
+
+
+/* LOCATION STYLES */
+
+.contact div:nth-of-type(3) h3 {
+	margin-bottom: 2vw;
+}
+
+.maps {
+    width: 100%;
+    height: 70vw;
+}
+
+
+/* FOOTER STYLES */
+
+
+.footer {
+	margin-top: 2vw;
+	background-color: #222;
+	padding: 3vw;
+	color:#c78c06;
+	line-height: 2.7rem;
+}
+
+.footer a {
+	color:#c78c06;
 }
