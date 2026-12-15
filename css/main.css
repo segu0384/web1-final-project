@@ -51,7 +51,7 @@ table {
 
 
 
-/* MAIN STYLES */
+/***** MAIN STYLES *****/
 
 * {
 	box-sizing: border-box;
@@ -75,10 +75,16 @@ body {
 	background-color: white;
 }
 
+button {
+	padding: 23px;
+	font-size: inherit;
+	border: 0;
+}
+
+/****** MOBILE STYLES *****/
 
 
-/* MOBILE STYLES */
-
+/* HEADER STYLES */
 
 
 .navigation {
@@ -110,12 +116,18 @@ nav ul li a{
 }
 
 nav li:first-child a {
-	display:flex;
-	justify-content: center;
+	/* Make the first button (home) colored differently  */
+	text-align: center;
 	color:#222;
 	background-color: #c78c06;
-	flex-basis: 100%;
+
+	/* stretch the background colour across the screen. Also can use flex-basis: 100%;s */
+	width: 100%;
+
+	/* create distance in between "home" and the top of the screen */
 	padding-top: 30vw;
+
+	/* Add a 2vw margin on each side of the yellow fill except for the bottom so all of the other nav elements are evenly spaced */
 	margin: 2vw 2vw 0 2vw;
 }
 
@@ -137,5 +149,71 @@ nav li:first-child a {
 	background-color:#222;
 	width: 35px;
 	border: 1px solid #c78c06;
+	padding: 0;
 	cursor: pointer;
+}
+
+
+/* BANNER STYLES */
+
+
+.banner {
+	/* Makes an anchor for Absolute children */
+	position: relative;
+}
+
+.banner img {
+	max-width:100%;
+}
+
+.banner-container {
+	/* absolute position keeps the banner container's position relative to the banner space */
+	position: absolute;
+
+	/* from MDN Web Docs and W3Schools, transform: translateY() keeps all of the elements in the middle of the banner even when resizing the window  */
+	top: 50%;
+	transform: translateY(-50%);
+
+	/* 0.45 for transparenct black background behind the text*/
+	background-color: rgba(0, 0, 0, 0.45);
+
+	/* padding so all the elements do not press against the edge of the screen */
+	padding: 1.3vw;
+}
+
+.banner h1 {
+	font-size: 3rem;
+	line-height: 4rem;
+	font-weight: bold;
+	color: white;
+	
+	/* larger amount of space in between the top of the black background and bottom paragraph text */
+	padding:7vw 0 4vw 0;
+}
+
+.banner p {
+	color: white;
+	line-height: 1.2rem;
+	font-size: 0.8rem;
+}
+
+.banner button {
+	/* add a margin so the button does not press against the paragraph text */
+	margin-top: 1vw;
+	background-color: #c78c06;
+	cursor: pointer;
+}
+
+
+
+/* ABOUT US STYLES */
+
+.about-us {
+	background-color: #ffe6ac;
+}
+
+
+.about-us img {
+	max-width: 100%;
+	padding: 1vw;
 }
