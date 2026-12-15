@@ -67,6 +67,21 @@ html {
 	font-size: 16px;
 }
 
+h1 {
+	font-size: 3rem;
+	font-weight: bold;
+}
+
+h2 {
+	font-size: 2.3rem;
+	font-weight: bold;
+}
+
+p {
+	line-height: 1.2rem;
+	font-size: 0.8rem;
+}
+
 main {
 	max-width: 1200px;
 }
@@ -147,9 +162,14 @@ nav li:first-child a {
 	font-size: 24px;
 	color: #c78c06;
 	background-color:#222;
+	/* set a width until it looks like a box */
 	width: 35px;
 	border: 1px solid #c78c06;
+	
+	/* Set the padding to 0 so that the default style does not impact the search bar button */
 	padding: 0;
+
+	/* make the cursor appear as a button when hovered over */
 	cursor: pointer;
 }
 
@@ -182,9 +202,7 @@ nav li:first-child a {
 }
 
 .banner h1 {
-	font-size: 3rem;
 	line-height: 4rem;
-	font-weight: bold;
 	color: white;
 	
 	/* larger amount of space in between the top of the black background and bottom paragraph text */
@@ -193,8 +211,6 @@ nav li:first-child a {
 
 .banner p {
 	color: white;
-	line-height: 1.2rem;
-	font-size: 0.8rem;
 }
 
 .banner button {
@@ -210,10 +226,18 @@ nav li:first-child a {
 
 .about-us {
 	background-color: #ffe6ac;
+	
+	/* add 1.3vw padding for each side to match with other sections but add 5vw padding for the bottom for larger space in between the paragraph and the bottom */
+	padding: 1.3vw 1.3vw 5vw 1.3vw;
 }
 
 
 .about-us img {
+	/* could also type "width: 100%;" keeps the image fitting on the screen */
 	max-width: 100%;
-	padding: 1vw;
+}
+
+.about-us h2 {
+	/* adds distance from the top and bottom of "About Us" text */
+	line-height: 4.5rem;
 }
