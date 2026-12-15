@@ -82,8 +82,17 @@ h3 {
 	font-weight: bold;
 }
 
+h4 {
+	font-size: 1rem;
+	font-weight: bold;
+}
+
 p {
 	line-height: 1.2rem;
+	font-size: 0.8rem;
+}
+
+label {
 	font-size: 0.8rem;
 }
 
@@ -256,6 +265,7 @@ nav li:first-child a {
 
 .services h2 {
 	line-height: 4rem;
+	padding-left: 1.3vw;
 }
 
 .services h3 {
@@ -286,6 +296,8 @@ nav li:first-child a {
 .vision {
 	/* makes an anchor for absolute children */
 	position: relative;
+
+	margin-bottom: 2rem;
 }
 
 .vision img {
@@ -315,7 +327,82 @@ nav li:first-child a {
 .vision button {
 	margin-top: 2vw;
 	color: white;
+	/* make the button a slightly transparent black (same as the one used on the banner background color) */
 	background-color: rgba(0, 0, 0, 0.45);
 	border: 1px solid #c78c06;
+	cursor: pointer;
+}
+
+
+/* OUR TEAM */
+
+.team div {
+	background-color:#ffe6ac;
+	margin: 1.3vw;
+	padding-bottom: 5vw;
+}
+
+.team h2 {
+	line-height: 4rem;
+	padding-left: 1.3vw;
+}
+
+.team img {
+	width: 100%;
+	margin-bottom: 3vw;
+}
+
+.team h3 {
+	padding-left: 1.3vw;
+	line-height: 2rem;
+}
+
+.team h4 {
+	padding-left: 1.3vw;
+}
+
+.team hr {
+	margin: 1.3vw;
+	color: #c78c06;
+}
+
+.team p {
+	padding-left: 1.3vw;
+}
+
+/* CONTACT US SECTION */
+
+.contact h2 {
+	margin-top: 10vw;
+}
+
+.contact h3 {
+	margin-top: 3vw;
+}
+
+.contact form{
+	display: flex;
+	flex-direction: column;
+	/* thanks to MDN, adds space in between everything as opposed to setting padding or line height. Gap also affects the distance in between elements and the button */
+	gap: 0.5rem;
+	padding: 1.3vw;
+}
+
+input {
+	border: 0.5px solid black;
+}
+
+textarea {
+	resize: none;
+	border: 0.5px solid black;
+	height: 20vw;
+	margin-bottom: 2vw;
+}
+
+.contact button {
+	align-self: flex-start;
+	padding: 0.2rem 0.4rem;
+	background-color: black;
+	color: #c78c06;
 	cursor: pointer;
 }
