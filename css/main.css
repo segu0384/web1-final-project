@@ -77,6 +77,11 @@ h2 {
 	font-weight: bold;
 }
 
+h3 {
+	font-size: 1.5rem;
+	font-weight: bold;
+}
+
 p {
 	line-height: 1.2rem;
 	font-size: 0.8rem;
@@ -215,7 +220,7 @@ nav li:first-child a {
 
 .banner button {
 	/* add a margin so the button does not press against the paragraph text */
-	margin-top: 1vw;
+	margin-top: 2vw;
 	background-color: #c78c06;
 	cursor: pointer;
 }
@@ -229,6 +234,9 @@ nav li:first-child a {
 	
 	/* add 1.3vw padding for each side to match with other sections but add 5vw padding for the bottom for larger space in between the paragraph and the bottom */
 	padding: 1.3vw 1.3vw 5vw 1.3vw;
+
+	/* add a slight distance between the "About Us" sectionn and "Our Services" section  */
+	margin-bottom: 2rem;
 }
 
 
@@ -240,4 +248,34 @@ nav li:first-child a {
 .about-us h2 {
 	/* adds distance from the top and bottom of "About Us" text */
 	line-height: 4.5rem;
+}
+
+
+/* OUR SERVICES STYLES */
+
+
+.services h2 {
+	line-height: 4rem;
+}
+
+.services h3 {
+	line-height: 4rem;
+}
+
+.services img {
+	/* make the image take up the entire screen */
+	width: 100%;
+}
+
+.services div {
+	background-color: #ffe6ac;
+	padding: 1.3vw;
+	margin: 1.3vw;
+}
+
+.services button {
+	margin-top: 2vw;
+	color: white;
+	background-color: black;
+	cursor: pointer;
 }
