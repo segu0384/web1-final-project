@@ -102,6 +102,8 @@ main {
 
 body {
 	background-color: white;
+	max-width: 1200px;
+	margin: 0 auto;
 }
 
 button {
@@ -117,8 +119,7 @@ button {
 
 
 .navigation {
-	max-width: 1200px;
-	position:relative;
+	position: relative;
 	background-color:#222;
 }
 
@@ -389,7 +390,6 @@ nav li:first-child a {
 .contact form{
 	display: flex;
 	flex-direction: column;
-	/* thanks to MDN, adds space in between everything as opposed to setting padding or line height. Gap also affects the distance in between elements and the button */
 	gap: 0.5rem;
 }
 
@@ -461,4 +461,87 @@ th {
 
 .footer a {
 	color:#c78c06;
+}
+
+/* LARGER SCREENS */
+
+@media screen and (min-width:720px) {
+	
+/* NAVIGATION STYLES */
+
+.navigation {
+	display: flex;
+
+	/* center the elements in the middle of the container */
+	align-items: center;
+
+	/* put equal space in between the nav elements */
+	justify-content: space-between;
+	margin: 0 auto;
+	background-color:#222;
+}
+
+#logo {
+	/* places the static image inside the fill container */
+    position: static; 
+
+	/* the padding here with the 2vw also expands the fill container */
+	padding: 2vw 2vw 2vw 10vw;
+
+  }
+
+nav ul {
+	/* makes the elements sit next to one another */
+	display: flex;
+	align-items: center;
+
+	/* adds slightly more space in between the nav elements */
+	gap: 1vw;
+  }
+
+nav ul li {
+	/* stop the "about us" from wrapping into another line */
+	white-space:nowrap;
+}
+
+nav ul li a {
+	color: #c78c06;
+	padding: 1.3vw;
+}
+
+nav li:first-child a {
+	color: #222;
+	background-color: #c78c06;
+
+	/* make the border around the selected button look more neat */
+	padding: 1.5vw 3vw;
+
+	/* replace the margin from the mobile style so the home button aligns */
+	margin: 0;
+}
+
+nav a:hover, nav a:active {
+	/* when hovered over other elements they give the same effect as the selected home */
+	background-color: #c78c06;
+	color: #222;
+	padding: 1.5vw 3vw;
+}
+
+.search-bar {
+	/* replaces it the flex-basis: 100%; and stops it from stretching out so much */
+	flex-basis: auto;
+
+	/* allow for the search bar to shrink and expand when resizing the window so that the search button does not get left out of the window */
+	min-width: 0;
+
+	/* similar padding to the logo */
+	padding: 0 10vw 0 0;
+}
+
+.search-bar input {
+	/* min width for the search input bar */
+	min-width: 0;
+	padding: 0.5rem 0.75rem;
+}
+
 }
