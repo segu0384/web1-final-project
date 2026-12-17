@@ -467,7 +467,7 @@ th {
 
 @media screen and (min-width:720px) {
 	
-/* NAVIGATION STYLES */
+/* HEADER STYLES */
 
 .navigation {
 	display: flex;
@@ -544,4 +544,27 @@ nav a:hover, nav a:active {
 	padding: 0.5rem 0.75rem;
 }
 
+/* BANNER STYLES */
+
+.banner img {
+	width:100%;
+	height: 500px;
+	/* With help from Digital Ocean, object-fit allows for the image to be cropped without it distorting and squishing the image */
+	object-fit: cover;
+}
+
+.banner-container {
+	/* add spacing between the left and right side of the transparent box */
+	margin:0 10vw 0 10vw;
+}
+
+.banner h1 {
+	/* larger amount of space in between the top of the black background and bottom paragraph text */
+	font-size: 4rem;
+}
+
+.banner button {
+	/* add a margin so the button does not press against the paragraph text */
+	margin-top: 1vw;
+}
 }
