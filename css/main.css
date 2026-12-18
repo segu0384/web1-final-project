@@ -96,13 +96,8 @@ label {
 	font-size: 0.8rem;
 }
 
-main {
-	max-width: 1200px;
-}
-
 body {
 	background-color: white;
-	max-width: 1200px;
 	margin: 0 auto;
 }
 
@@ -298,7 +293,7 @@ nav li:first-child a {
 	/* makes an anchor for absolute children */
 	position: relative;
 
-	margin-bottom: 2rem;
+	margin-bottom: 3vw;
 }
 
 .vision img {
@@ -602,6 +597,11 @@ nav a:hover, nav a:active {
 	gap: 1.3vw;
 }
 
+.services {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
 /* Each service card */
 
 .services div {
@@ -645,6 +645,19 @@ nav a:hover, nav a:active {
 
 .field button {
 	margin: 0.8vw 0.8vw 0.8vw 0.8vw;
+}
+
+/* OUR VISION */
+
+.vision {
+	margin-bottom: 3vw;
+	margin-top: 2vw;
+}
+
+.vision div {
+	position: absolute;
+	padding:3vw;
+	max-width: 1200px;
 }
 
 }
