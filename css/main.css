@@ -722,5 +722,62 @@ nav a:hover, nav a:active {
 }
 
 
+/* CONTACT STYLES */
+
+
+.contact {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	
+	/* set a gap in between the columns */
+	column-gap: 2rem;
+	
+	/* set the max width and center the elements */
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.contact h2 {
+	grid-column: 1 / -1;
+	margin-top: 4vw;
+}
+
+/* style the "send a message" part */
+.contact div:nth-of-type(1) {
+	grid-column: 1;
+	grid-row: 2;
+}
+
+/* style the "location" part */
+.contact div:nth-of-type(3) {
+	grid-column: 2;
+	grid-row: 2;
+	display: grid;
+
+	height: 100%;
+
+	/* align the location to the message boxes */
+	grid-template-rows: auto 1fr;
+}
+
+/* style the "hours of operation" segment */
+.contact div:nth-of-type(2) {
+	grid-column: 1 / -1;
+	grid-row: 3;
+}
+
+.contact textarea {
+	margin-bottom: 0.75rem;
+}
+
+.contact .maps {
+	/* prevent the map from clipping */
+	max-height: 500px;
+}
+
+.contact th,
+.contact td {
+	padding: 0.9rem 1rem;
+}
 
 }
