@@ -567,4 +567,84 @@ nav a:hover, nav a:active {
 	/* add a margin so the button does not press against the paragraph text */
 	margin-top: 1vw;
 }
+
+
+/* ABOUT US */
+
+
+.about-us {
+	/* use display flex to have the elements be able to sit next to each other */
+	display: flex;
+	align-items: flex-start;
+	gap: 1rem;
+
+	/* replace mobile padding with 1.3vw */
+	padding: 1.3vw;
+}
+
+
+.about-us img {
+	width: 100%;
+	margin-left: 5vw;
+}
+
+.about-us h2 {
+	/* slightly modify line height and add a bottom margin to make the gap between the about us text and paragraph text more clean */
+	line-height: 3rem;
+	margin-bottom: 3vw;
+}
+
+/* SERVICES STYLES */
+
+.field {
+	display: grid;
+	grid-template-columns: repeat(6, 1fr);
+	gap: 1.3vw;
+}
+
+/* Each service card */
+
+.services div {
+	padding: 0;
+	margin: 0;
+	background-color: white;
+}
+
+.services h2 {
+	padding-left: 0;
+}
+
+.field div {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffe6ac;
+  padding: 0;
+  margin: 0;
+}
+
+/* Top row: 2 cards (each takes 3 of the 6 columns) */
+.field div:nth-child(-n + 2) {
+  grid-column: span 3;
+  margin:0;
+}
+
+/* Bottom row: 3 cards (each takes 2 of the 6 columns) */
+.field div:nth-child(n + 3) {
+  grid-column: span 2;
+}
+
+.field img {
+  width: 100%;
+  margin: 0;
+  object-fit: cover;
+}
+
+.field h3, .field p {
+	padding-left: 1vw;
+}
+
+.field button {
+	margin: 0.8vw 0.8vw 0.8vw 0.8vw;
+}
+
 }
