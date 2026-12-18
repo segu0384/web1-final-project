@@ -592,7 +592,9 @@ nav a:hover, nav a:active {
 /* SERVICES STYLES */
 
 .field {
+	/* use a grids here to align all of the fields */
 	display: grid;
+	/* create 6 equal width columns */
 	grid-template-columns: repeat(6, 1fr);
 	gap: 1.3vw;
 }
@@ -615,8 +617,6 @@ nav a:hover, nav a:active {
 }
 
 .field div {
-  display: flex;
-  flex-direction: column;
   background-color: #ffe6ac;
   padding: 0;
   margin: 0;
@@ -655,9 +655,72 @@ nav a:hover, nav a:active {
 }
 
 .vision div {
-	position: absolute;
 	padding:3vw;
 	max-width: 1200px;
 }
+
+/* OUR TEAM SECTION */
+
+.team {
+	/* use grids here to align everything */
+    display: grid;
+	grid-template-columns: 1fr;
+
+	/* set the max width and center the elements */
+	max-width: 1200px;
+	margin: 0 auto;
+  }
+  
+.team h2 {
+	padding-left: 0;
+}
+
+/* Thanks to MDN, using ">" is a more direct child combinator and helps the text here wrap properly Each member card is a 2-column grid */
+.team > div {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+
+	/* keeps the bottom and top row properly connected */
+	margin: 0;
+	padding: 0;
+}
+
+/* John Doe image is placed left, text right */
+.team div:first-of-type div {
+	grid-column: 2;
+	grid-row: 1;
+}
+
+/* Bob Rite image is placed right, text left */
+.team div:last-of-type img {
+	grid-column: 2;
+	grid-row: 1;
+}
+
+.team div:last-of-type div {
+	grid-column: 1;
+	grid-row: 1;
+}
+
+.team img {
+	width: 100%;
+	object-fit: cover;
+
+	/* remove the space at the bottom of the image */
+	margin-bottom: 0;
+}
+
+.team h3, .team h4, .team p {
+	/* correctly align text */
+	margin: 0;
+	padding-left: 0;
+}
+
+.team hr {
+	margin: 0.75rem 0;
+	border: 1px solid #c78c06;
+}
+
+
 
 }
